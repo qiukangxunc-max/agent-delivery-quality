@@ -50,4 +50,4 @@ AI 最常见的翻车不是做错，而是「声称完成但没做」：说已�
 
 ## 协议
 
-MIT License，见 [LICENSE](LICENSE)。
+本仓库内容采用 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hans) 协议，见 [LICENSE](LICENSE)：可自由分享与改编，须署名出处，不得用于商业用途。
