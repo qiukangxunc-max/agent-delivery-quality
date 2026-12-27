@@ -41,13 +41,23 @@ AI 最常见的翻车不是做错，而是「声称完成但没做」：说已�
 > 未确认项：……（需要谁确认什么）
 > 复验方式：改完后只复验要改项与受影响项，复验通过再交付。
 
+## 安装（引流版）
+
+本仓库 `skills/agent-delivery-quality/SKILL.md` 是引流版（框架＋样例），可直接装入 Agent：
+
+```bash
+npx skills add qiukangxunc-max/agent-delivery-quality
+```
+
+或作为插件市场添加：`/plugin marketplace add qiukangxunc-max/agent-delivery-quality`
+
 ## 完整版
 
-本仓库是框架与样本。完整版含证据包模板、计数对账口径、验收节奏分档、交付回报写法与自检清单，作为可直接装入 Agent 的 Skill 提供：
+完整版含证据包模板、原样传递操作细则与自检表、视觉核对逐项做法、验收结论模板、验收节奏分档、交付回报写法与自检清单，作为可直接装入 Agent 的 Skill 在付费渠道提供：
 
 - 官网：[cansonqiu.com](https://cansonqiu.com)
-- 支付宝 SkillPay 搜索「Agent 交付质量验收」
+- 支付宝 SkillPay 搜索「Agent交付质量验收」（29.9 元买断）
 
 ## 协议
 
-本仓库内容采用 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hans) 协议，见 [LICENSE](LICENSE)：可自由分享与改编，须署名出处，不得用于商业用途。
+本仓库内容采用 MIT 协议，见 [LICENSE](LICENSE)。

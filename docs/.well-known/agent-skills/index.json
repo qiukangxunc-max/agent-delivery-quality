@@ -1,0 +1,12 @@
+{
+  "skills": [
+    {
+      "name": "agent-delivery-quality",
+      "description": "Three-gate acceptance for agent deliverables: evidence pack, verbatim handoff, visual check.",
+      "version": "1.0.0",
+      "source": "github:qiukangxunc-max/agent-delivery-quality",
+      "path": "skills/agent-delivery-quality",
+      "install": "npx skills add qiukangxunc-max/agent-delivery-quality"
+    }
+  ]
+}

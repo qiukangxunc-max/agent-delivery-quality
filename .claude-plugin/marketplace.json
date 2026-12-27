@@ -1,0 +1,23 @@
+{
+  "name": "agent-delivery-quality",
+  "owner": {
+    "name": "qiukangxunc-max",
+    "url": "https://github.com/qiukangxunc-max"
+  },
+  "metadata": {
+    "description": "Three-gate acceptance for agent deliverables: evidence pack, verbatim handoff, visual check.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "agent-delivery-quality",
+      "description": "Three-gate acceptance for agent deliverables: evidence pack, verbatim handoff, visual check.",
+      "version": "1.0.0",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/agent-delivery-quality"
+      ]
+    }
+  ]
+}
